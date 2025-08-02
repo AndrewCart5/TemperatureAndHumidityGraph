@@ -1,0 +1,1 @@
+keytool -import -trustcacerts -alias zsroot -file certs/ZSRoot.crt -keystore $JAVA_HOME/lib/security/cacerts -storepass changeit -noprompt

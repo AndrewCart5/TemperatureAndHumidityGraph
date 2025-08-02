@@ -1,0 +1,30 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8080:8080"
+      - "5005:5005"
+    develop:
+      watch:
+        - action: sync
+          path: ./backend/src/
+          target: /app/src/
+    networks:
+      - app-network
+    entrypoint: ["bash", "/app/entrypoint.sh"]
+  frontend:
+    build: ./frontend
+    ports:
+      - "4200:4200"
+    develop:
+      watch:
+        - action: sync
+          path: ./frontend/src
+          target: /app/src/
+    depends_on:
+      - backend
+    networks:
+      - app-network
+networks:
+  app-network:
+    driver: bridge
