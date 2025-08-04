@@ -6,6 +6,8 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm install
 
+ENV PROXY_ENV=docker
+
 COPY . .
 
 EXPOSE 4200
