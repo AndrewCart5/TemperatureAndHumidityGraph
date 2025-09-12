@@ -21,7 +21,9 @@ npm install
 ng serve
 ```
 
-For documentation, refer to the [Angular documentation](https://angular.dev/overview).
+The frontend is configured to run on port 4200. You can see it by navigating to `http://localhost:4200` in your web browser.
+
+For further documentation, refer to the [Angular documentation](https://angular.dev/overview).
 
 ## Backend
 The backend is built with Spring Boot and can be run using the following commands (if only working on the backend):
@@ -29,6 +31,8 @@ The backend is built with Spring Boot and can be run using the following command
 cd backend
 ./gradlew bootRun
 ```
+
+The backend is configured to run on port 8080. You can see it by navigating to `http://localhost:8080` in your web browser.
 
 The backend has spring-boot-devtools enabled for hot reloading during development. This means that whenver the backend is recompiled, Spring will automatically re-serve the latest changes. For further documentation on this feature, refer to the [Spring Boot dev tools](https://docs.spring.io/spring-boot/reference/using/devtools.html).
 
