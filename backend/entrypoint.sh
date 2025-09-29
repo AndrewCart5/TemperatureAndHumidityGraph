@@ -1,8 +1,3 @@
-#!/bin/bash
-# Start gradle build in the background
-trap 'echo Shutting down...; kill $BUILD_PID $RUN_PID; exit 0' SIGTERM SIGINT
-
-
 gradle build --no-daemon --continuous -xtest &
 BUILD_PID=$!
 
